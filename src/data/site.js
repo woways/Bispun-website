@@ -239,7 +239,26 @@ export const site = {
     note: "Annual plans. Upgrade without changing your existing CRM data.",
     plans: [
       {
+        name: "Starter",
+        key: "starter",
+        price: "₹4,999",
+        period: "/year",
+        blurb: "The entry tier for small teams of up to 2 users.",
+        features: [
+          "Up to 2 users",
+          "Dashboard & core analytics",
+          "UTM Leads & Lead Store",
+          "Admissions management",
+          "Revenue tracking",
+          "In-app notifications",
+          "Standard support",
+        ],
+        cta: "Choose Starter",
+        highlighted: false,
+      },
+      {
         name: "Basic",
+        key: "basic",
         price: "₹27,000",
         period: "/year",
         blurb: "Essential CRM tools for teams getting started.",
@@ -256,6 +275,7 @@ export const site = {
       },
       {
         name: "Pro",
+        key: "pro",
         price: "₹54,000",
         period: "/year",
         blurb: "Built for growing consultancies that need more operational control.",
@@ -272,6 +292,7 @@ export const site = {
       },
       {
         name: "Advanced",
+        key: "advanced",
         price: "₹81,000",
         period: "/year",
         blurb: "Complete CRM flexibility for larger and more complex operations.",
@@ -312,7 +333,7 @@ export const site = {
     },
     {
       q: "How is Bispun billed?",
-      a: "Bispun uses annual billing. The current plans are Basic, Pro and Advanced, with annual pricing shown above.",
+      a: "Bispun uses annual billing. The current plans are Starter, Basic, Pro and Advanced, with annual pricing shown above.",
     },
   ],
 

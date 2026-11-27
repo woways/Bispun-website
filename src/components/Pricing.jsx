@@ -57,6 +57,13 @@ export default function Pricing() {
   const isOfferActive = (plan) =>
     Boolean(plan.offerActive && plan.offerPrice);
 
+  // Deep-link each plan button to the CRM-hosted signup with the plan key
+  // preselected (e.g. /signup/starter). The hosted page runs the full Razorpay
+  // checkout. Falls back to the plain signup URL when a plan has no key.
+  const signupBase = String(site.actions.signup.href || "").replace(/\/+$/, "");
+  const planHref = (plan) =>
+    authHref(plan.key ? `${signupBase}/${plan.key}` : signupBase);
+
   return (
     <section id="pricing" className="bg-white py-20 sm:py-24">
       <div className="container-x">
@@ -67,7 +74,7 @@ export default function Pricing() {
           <div className="mt-5 inline-flex rounded-full border border-brand-200 bg-brand-50 px-4 py-2 text-xs font-bold text-brand-700">Annual billing</div>
         </div>
 
-        <div className="mt-12 grid gap-5 lg:grid-cols-3">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {plans.map((p) => (
             <div
               key={p.name}
@@ -123,7 +130,7 @@ export default function Pricing() {
               </ul>
 
               <a
-                href={authHref(site.actions.login.href)}
+                href={planHref(p)}
                 className={`mt-7 inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 ${
                   p.highlighted
                     ? "bg-brand-600 text-white hover:bg-brand-500 focus-visible:ring-offset-slate-950"
