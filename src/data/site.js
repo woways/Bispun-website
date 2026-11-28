@@ -237,10 +237,32 @@ export const site = {
 
   pricing: {
     note: "Annual plans. Upgrade without changing your existing CRM data.",
+    eyebrow: "Pricing plans",
+    title: "Choose the right plan for your business",
+    subtitle:
+      "Compare annual plans and upgrade without changing your existing CRM data.",
+    trust: [
+      {
+        icon: "shield",
+        title: "Your data stays intact",
+        text: "Your CRM records stay unchanged when you renew or switch plans.",
+      },
+      {
+        icon: "activation",
+        title: "Instant activation",
+        text: "New features unlock as soon as your payment is verified.",
+      },
+      {
+        icon: "secure",
+        title: "Secure payments",
+        text: "Checkout is secured by Razorpay, with an invoice for every payment.",
+      },
+    ],
     plans: [
       {
         name: "Starter",
         key: "starter",
+        tag: "2 Users",
         price: "₹4,999",
         period: "/year",
         blurb: "The entry tier for small teams of up to 2 users.",
@@ -259,6 +281,7 @@ export const site = {
       {
         name: "Basic",
         key: "basic",
+        tag: "Teams",
         price: "₹27,000",
         period: "/year",
         blurb: "Essential CRM tools for teams getting started.",
@@ -293,6 +316,7 @@ export const site = {
       {
         name: "Advanced",
         key: "advanced",
+        tag: "Enterprise",
         price: "₹81,000",
         period: "/year",
         blurb: "Complete CRM flexibility for larger and more complex operations.",
