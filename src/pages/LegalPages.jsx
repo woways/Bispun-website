@@ -43,7 +43,7 @@ export function PrivacyPolicyPage() {
       <PageIntro
         eyebrow="Legal"
         title="Privacy Policy"
-        description="How Bispun handles information submitted through this website and our sales or demo process."
+        description="How Bispun CRM and its public website handle personal information, including connected Google accounts and integrations."
       />
       <PolicyShell>
         <PolicySection title="1. Information we collect">
@@ -96,11 +96,34 @@ export function PrivacyPolicyPage() {
           <p>We may update this policy as the website, CRM or our business processes change. The latest version will be posted on this page.</p>
         </PolicySection>
 
-        <PolicySection title="9. Contact">
+        <PolicySection title="9. Bispun CRM and Google account data">
+          <p>Bispun CRM is a business management service operated by Woways Private Limited. Its CRM functions include lead management, counselling, admissions, communications, scheduling, team management and revenue records. CRM data may include customer and lead contact details, business records, communications, appointments and account information entered by authorised workspace users.</p>
+          <p>Connecting a Google account is optional. Bispun requests the following permissions to provide the connected features:</p>
+          <ul className="list-disc space-y-3 pl-5">
+            <li><strong>Google identity and email (openid and userinfo.email):</strong> identifies the connected Google account and displays its email address in integration settings.</li>
+            <li><strong>Google Calendar (calendar.events):</strong> creates, retrieves, updates or cancels CRM-linked calendar events; generates Google Meet links; and sends event invitations and changes to chosen attendees. Event information includes event titles, descriptions, dates and times, attendee email addresses, location, event identifiers and meeting links.</li>
+            <li><strong>Gmail (gmail.send):</strong> sends emails from an authorised connected account, such as lead communications, test emails, verification codes, welcome emails and system notifications. The integration processes sender and recipient details, message subject, content, user-selected attachments and delivery identifiers. The send-only permission does not grant access to read a Gmail inbox.</li>
+          </ul>
+          <p>Google Drive or Docs links that users choose to include in messages are treated as links; the listed Google permissions do not grant Bispun Google Drive file-reading access.</p>
+        </PolicySection>
+
+        <PolicySection title="10. Storage, sharing and security of Google data">
+          <p>Bispun stores the connected Google email address, granted scopes, connection time and encrypted OAuth refresh token in its server-side database so that authorised features can continue working. Linked Calendar event identifiers and meeting links may be retained with CRM appointments. Lead communication history may retain the sender, recipient, subject, message, attachment names, delivery status and provider message identifier.</p>
+          <p>Google processes requests to send Gmail messages and manage Calendar events. Selected recipients and attendees receive the relevant message or invitation. Such activity may also be visible to authorised members of the relevant CRM workspace according to their permissions. Hosting and database providers process data as necessary to operate and protect the service.</p>
+          <p>Google account data is used to provide and support the disclosed CRM features. We do not sell Google user data or use it for advertising, profiling for advertising, or training general-purpose AI models. Access and disclosure must remain consistent with the purposes described here and the Google API Services User Data Policy.</p>
+          <p>Bispun's use and transfer of information received from Google APIs adhere to the <a className="font-semibold text-brand-700 hover:underline" href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+        </PolicySection>
+
+        <PolicySection title="11. Google data retention, deletion and disconnect">
+          <p>Connection credentials and identifying connection details are retained while the Google integration is connected. Disconnecting the Google account in Bispun Settings → Integrations (or the administrator's system sender settings) removes the stored connection details from the active account record. You can also revoke Bispun's access directly in your <a className="font-semibold text-brand-700 hover:underline" href="https://myaccount.google.com/connections" target="_blank" rel="noreferrer">Google Account connections</a>.</p>
+          <p>Disconnecting stops future requests using that connection. It does not automatically delete previously sent messages or calendar events in Google, or existing CRM communication and appointment records. Those CRM records are retained as needed for the service and applicable business, security or legal obligations. You can request access, correction or deletion of Google-related data held by Bispun by contacting us at <a className="font-semibold text-brand-700 hover:underline" href={"mailto:" + site.brand.email}>{site.brand.email}</a>. We review requests with the relevant workspace and applicable legal retention requirements. Google-hosted data can be managed separately in your Google account.</p>
+        </PolicySection>
+
+        <PolicySection title="12. Contact">
           <p>
             Privacy questions can be sent to <a className="font-semibold text-brand-700 hover:text-brand-800" href={`mailto:${site.brand.email}`}>{site.brand.email}</a>.
           </p>
-          <p className="text-xs text-slate-400">Last updated: {LAST_UPDATED}</p>
+          <p className="text-xs text-slate-400">Last updated: December 8, 2026</p>
         </PolicySection>
       </PolicyShell>
     </>

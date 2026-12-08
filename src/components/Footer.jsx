@@ -22,6 +22,10 @@ export default function Footer() {
               {brand.tagline}. Run your business from one clear workspace.
             </p>
 
+            <p className="mt-3 max-w-xs text-xs leading-5 text-slate-500">
+              Bispun CRM uses optional Google account integrations for scheduling Calendar events and Google Meet invitations, and for sending business emails through Gmail, including account verification and service notifications.{" "}
+              <a href="/privacy" className="font-medium text-brand-700 hover:underline">Learn about Google data use.</a>
+            </p>
             <div className="mt-4 space-y-1 text-sm text-slate-500">
               <a
                 className="block transition hover:text-brand-700"
