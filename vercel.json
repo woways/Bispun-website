@@ -25,6 +25,10 @@
       "destination": "https://consulbuzz.vercel.app/signup/:path*"
     },
     {
+      "source": "/pay/:path*",
+      "destination": "https://consulbuzz.vercel.app/pay/:path*"
+    },
+    {
       "source": "/app",
       "destination": "https://consulbuzz.vercel.app/app"
     },

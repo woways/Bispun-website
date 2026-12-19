@@ -36,6 +36,8 @@ export default function Pricing() {
               : 0;
           return {
             ...p,
+            // Route to the authoritative CRM plan shown at this price.
+            key: live.key || p.key,
             price: inr(live.yearlyPrice),
             offerActive: offerLive,
             offerPrice: offerLive ? inr(b.subtotal) : null,
